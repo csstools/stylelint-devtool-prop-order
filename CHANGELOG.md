@@ -2,7 +2,7 @@
 
 ### 2.0.0
 
-- Updated: peer `stylelint` to `^18.0.0` (breaking)
+- Updated: peer `stylelint` to `> 18` (breaking)
 - Updated: Node.js to `^22.22.2 || ^24.15.0 || >=26.0.0` (breaking)
 - Updated: `stylelint-order` to v8
 - Updated: autofix behavior to use `report` fix callbacks
