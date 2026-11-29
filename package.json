@@ -1,6 +1,6 @@
 {
   "name": "stylelint-devtool-prop-order",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Enforce CSS property ordering like Chrome DevTools",
   "author": "Jonathan Neal <jonathantneal@hotmail.com>",
   "license": "CC0-1.0",
@@ -16,20 +16,20 @@
   ],
   "scripts": {
     "prepublishOnly": "npm test",
-    "test": "stylelint-tape"
+    "test": "node --test"
   },
   "engines": {
-    "node": ">=16.0.0"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "dependencies": {
-    "stylelint-order": "^5.0.0"
+    "stylelint-order": "^8.1.3"
   },
   "devDependencies": {
-    "stylelint": "^14.15.0",
-    "stylelint-tape": "^3.0.0"
+    "stylelint": "^18.0.0",
+    "stylelint-test-rule-node": "^2.0.0"
   },
   "peerDependencies": {
-    "stylelint": ">= 10"
+    "stylelint": "^18.0.0"
   },
   "keywords": [
     "stylelint",
